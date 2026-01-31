@@ -1,0 +1,7 @@
+{
+  "git_sha": "385b3078e93f44fd8230b31ccfbfb159c3c3bf2a",
+  "rpcs": [
+    "0x49584ee53228ca97c91c19a4257f49ceecf6cd1ed940766481c1aea386ad864a"
+  ],
+  "allows_public_rpcs": false
+}

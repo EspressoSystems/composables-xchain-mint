@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: "0x7C8BaafA542c57fF9B2B90612bf8aB9E86e22C09"
+    chainName: source
+    connections:
+      - token: ethereum|destination|0x193521C8934bCF3473453AF4321911E7A89E0E12
+    decimals: 18
+    name: Ether
+    standard: EvmHypNative
+    symbol: ECWETH
+  - addressOrDenom: "0x193521C8934bCF3473453AF4321911E7A89E0E12"
+    chainName: destination
+    connections:
+      - token: ethereum|source|0x7C8BaafA542c57fF9B2B90612bf8aB9E86e22C09
+    decimals: 18
+    name: Espresso Composables WETH
+    standard: EvmHypSynthetic
+    symbol: ECWETH

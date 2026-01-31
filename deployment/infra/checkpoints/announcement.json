@@ -1,0 +1,14 @@
+{
+  "value": {
+    "validator": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+    "mailbox_address": "0x000000000000000000000000d9140951d8ae6e5f625a02f5908535e16e3af964",
+    "mailbox_domain": 31337,
+    "storage_location": "file:///tmp/hyperlane-validator-signatures-source"
+  },
+  "signature": {
+    "r": "0x4ed530363bd7d4a6adbeecfbded32357881f861969d75114e86858dcc0e44620",
+    "s": "0x322b69edda0901c3f9cf56e793aaab46065aafa564f8b6d9617920621037d661",
+    "v": 28
+  },
+  "serialized_signature": "0x4ed530363bd7d4a6adbeecfbded32357881f861969d75114e86858dcc0e44620322b69edda0901c3f9cf56e793aaab46065aafa564f8b6d9617920621037d6611c"
+}
